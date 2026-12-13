@@ -26,7 +26,7 @@ This formalization has no external Lean dependencies (pure Lean 4 core).
 | `LambdaCSP/Syntax.lean` | §3.1–3.2, Fig. 1 | Types, terms, transitions, iterated stage operators, two-sorted renaming & simultaneous substitution, algebraic laws | Done |
 | `LambdaCSP/Typing.lean` | §3.3–3.4, Fig. 2–3 | Subtyping (`<:`), typing (`Γ; Δ ⊢^A M : τ`), **Lemma 1** (Substitution Lemma) | Done |
 | `LambdaCSP/Reduction.lean` | §3.2, §3.4 | Full reduction (`→`), **Theorem 1** (Subject Reduction) | Done |
-| `LambdaCSP/Confluence.lean` | §3.4 | Parallel reduction & complete development, **Theorem 3** (Confluence) | Planned |
+| `LambdaCSP/Confluence.lean` | §3.4 | Parallel reduction & complete development, **Theorem 3** (Confluence) | Done |
 | `LambdaCSP/StrongNorm.lean` | §3.4 | Erasure to STLC, non-$\beta$ termination, STLC strong normalization, **Theorem 2** (Strong Normalization) | Planned |
 | `LambdaCSP/Staged.lean` | §4, Fig. 4 | Staged values, redexes, evaluation contexts, staged reduction (`→_s`), **Theorem 4** (`→_s ⊆ →`), **Theorem 5** (Unique Decomposition), **Theorem 6** (Progress), **Theorem 7** (Type-Safe Residualization) | Planned |
 
