@@ -1,0 +1,6 @@
+name = "lambda-csp"
+version = "0.1.0"
+defaultTargets = ["LambdaCSP"]
+
+[[lean_lib]]
+name = "LambdaCSP"
